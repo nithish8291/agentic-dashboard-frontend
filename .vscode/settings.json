@@ -1,0 +1,8 @@
+{
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/fc254008-286d-4287-a23d-ba8ce295bb27/resourceGroups/DefaultResourceGroup-CUS/providers/Microsoft.Web/sites/powerbi-agent-frontend-dev",
+    "appService.deploySubpath": "dist"
+}
